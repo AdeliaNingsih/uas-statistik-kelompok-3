@@ -1,0 +1,4 @@
+Perbandingan,Statistik Wilcoxon,P-value,P-value Holm,Signifikan
+For-Loop vs List Comprehension,0.0,1.7333066441991056e-06,1.7333066441991056e-06,True
+For-Loop vs NumPy Vectorized,0.0,1.862645149230957e-09,5.587935447692871e-09,True
+List Comprehension vs NumPy Vectorized,0.0,1.862645149230957e-09,5.587935447692871e-09,True

@@ -1,0 +1,4 @@
+Perbandingan,Speedup,Penghematan Waktu (%)
+For-Loop vs List Comprehension,1.0584355432405634,5.5209354611858545
+For-Loop vs NumPy,17.86865397844531,94.40360756212368
+List Comprehension vs NumPy,16.882137124512724,94.07657932982899

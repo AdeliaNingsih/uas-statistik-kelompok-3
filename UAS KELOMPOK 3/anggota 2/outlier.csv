@@ -1,0 +1,7 @@
+Metode,Run,Nilai (ms),Posisi
+For-Loop,18,273.56,atas
+For-Loop,30,271.06,atas
+List Comprehension,21,253.62,atas
+NumPy,12,16.14,atas
+NumPy,15,17.8,atas
+NumPy,21,16.39,atas
